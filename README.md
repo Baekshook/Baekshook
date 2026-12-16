@@ -16,7 +16,7 @@
 
 - 🧱 **도메인이 있는 서비스를 끝까지** — 요청 · 협상 · 계약이 이어지는 CRM, 주문 · 재고 · 배송 관리, NFT 민팅과 거래
 - ⛓ **온체인 로직을 직접** — Solidity로 작성한 ERC-721 컨트랙트와 프론트엔드를 연결해 배포까지
-- 🤖 **LLM을 제품 기능으로** — Groq Llama 3.3 70B를 활용한 AI 반려동물 돌봄 매칭 서비스
+- 🧩 **역할 분리와 실무 워크플로우** — 관리자 · 거래처 · 배송기사 권한이 나뉜 주문 · 재고 관리부터 업무용 웹 유틸리티까지
 - ⚙️ **반복 업무를 도구로** — Google Apps Script 기반 업무 자동화 툴과 플랫폼 목업 구축
 
 ---
@@ -70,7 +70,7 @@
 | **JavaScript / TypeScript** | `▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱` **75%** | 프론트엔드 · 백엔드 · 컨트랙트 연동 |
 | **MySQL / PostgreSQL** | `▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱` **40%** | 관계형 DB 설계 · 활용 (TypeORM 등) |
 | **R** | `▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱` **40%** | 시뮬레이션 · 데이터 분석 (`Simulation-R`) |
-| **Python** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` **35%** | 서버리스 백엔드 · 자동화 (`smart-fridge`) |
+| **Python** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` **35%** | 시뮬레이션 알고리즘 · 스크립트 자동화 |
 
 ---
 
@@ -79,7 +79,7 @@
 | Project | Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[CRM_Projects](https://github.com/Baekshook/CRM_Projects)**<br>가수 섭외 CRM | 행사 · 축제 가수 섭외를 **요청 → 매칭 → 협상 → 견적 → 계약 → 정산**까지 관리하는 사내 업무용 CRM<br>**14개 도메인 모듈 · 45개 페이지** | `Next.js 14` `NestJS 10` `TypeORM` `PostgreSQL` `Docker` | [Repo](https://github.com/Baekshook/CRM_Projects) · [Live](https://crm-projects-sepia.vercel.app) |
-| **[smart-fridge](https://github.com/Baekshook/smart-fridge)**<br>멍냥케어 | 반려동물 정보를 입력하면 LLM이 맞춤 펫시터 프로필 · 서비스 패키지 · 예상 비용을 제안하는 AI 돌봄 매칭 서비스<br>API 키를 서버리스로 분리 | `Vanilla JS` `Vercel Python Serverless` `Groq Llama 3.3 70B` | [Repo](https://github.com/Baekshook/smart-fridge) · [Live](https://smart-fridge-ochre.vercel.app) |
+| **[MIS](https://github.com/Baekshook/MIS)**<br>의류 브랜드 관리 시스템 | 의류 브랜드의 **주문 · 재고 · 배송** 흐름을 관리자 · 거래처 · 배송기사 3개 역할로 분리해 구현한 웹 애플리케이션 | `React` `JavaScript` `Vercel` | [Repo](https://github.com/Baekshook/MIS) · [Live](https://mis-delta.vercel.app) |
 | **[NFT-exchange](https://github.com/Baekshook/NFT-exchange)**<br>NFT 마켓플레이스 | `MintNft` · `SaleNFT` ERC-721 컨트랙트 2개로 **민팅 → 소유 → 판매 승인 → 거래** 흐름을 구현<br>IPFS(Pinata) 메타데이터 연동 | `Solidity` `React 18` `web3.js` `Chakra UI` `Pinata IPFS` | [Repo](https://github.com/Baekshook/NFT-exchange) · [Live](https://baekshook-marketplace.vercel.app) |
 | **[We-ing/matzip](https://github.com/We-ing/matzip)**<br>로컬맛.zip | 32강 토너먼트로 입맛 유형을 판정하고 카카오톡 공유로 확산하는 **음식 이상형 월드컵** 웹앱 | `React 18` `react-router-dom` `Kakao JS SDK` | [Repo](https://github.com/We-ing/matzip) · [Live](https://matzipdao.vercel.app) |
 
@@ -87,7 +87,6 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[MIS](https://github.com/Baekshook/MIS)** | 의류 브랜드 주문 · 재고 · 배송 관리 — 관리자 / 거래처 / 배송기사 역할 분리 | `JavaScript` |
 | **[TOcO-MintingPage](https://github.com/Baekshook/TOcO-MintingPage)** | MetaMask 연동 ERC-721 민팅 페이지 | `Solidity` `React` `web3.js` `Chakra UI` |
 | **[vat-calculator](https://github.com/Baekshook/vat-calculator)** · [Live](https://baekshook.github.io/vat-calculator/) | 부가가치세 계산기 — 합계금액 ↔ 공급가액 · 부가세 역산, 세율 설정 | `HTML` `CSS` `JavaScript` |
 | **[Simulation-R](https://github.com/Baekshook/Simulation-R)** | R로 작성한 병원 응급실 운영 시뮬레이션 (도착률 · 서비스율 · 의사 · 병상 파라미터, CRN 적용) | `R` |
